@@ -16,6 +16,7 @@ An experimental Uzbek Latin orthography and custom Gentium-based OpenType font (
 - `UzbekGentium.sfd` — editable FontForge source file.
 - `Özbek.ahk` — AutoHotkey v2 script for typing the full letter set and combining marks (`Right Alt` + `` ` `` for `U+0300`, `Right Alt` + `Shift` + `` ` `` for `U+030F`, `Right Alt` + `[` for `U+0308`, `Right Alt` + `-` for `U+0304`, `Right Alt` + `]` for `U+0302`).
 - `uzbek_graves.fea` — OpenType feature rules used to build the substitutions.
+- `YaɲgiÖzbek.odt` — Orthography and Alphabet of Maxïmalist-Etÿmologïc Özbek with a lot of examples.
 
 ## Quick start (Windows)
 1. Download `UzbekGentium.ttf`, right-click it, and choose **Install for all users**.
