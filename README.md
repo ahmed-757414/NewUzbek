@@ -23,5 +23,7 @@ An experimental Uzbek Latin orthography and custom Gentium-based OpenType font (
 2. Install **AutoHotkey v2** and double-click `Özbek.ahk`.
 3. Select **UzbekGentium** in LibreOffice Writer (or any OpenType-capable editor) and type normally.
 
-## License note
-Based on Gentium (SIL Open Font License 1.1). Keep the original SIL OFL notice if redistributing modified font files.
+## License & Copyright
+- **`YaŋgiÖzbek.odt` (rulebook):** © 2026 ahmed-757414. All rights reserved. You may read it for personal reference, but do not copy, redistribute, or republish the rulebook text without permission.
+- **`Özbek.ahk` and `uzbek_graves.fea`:** Free to use, modify, and share under the MIT License.
+- **`UzbekGentium.ttf` and `UzbekGentium.sfd`:** Based on Gentium and licensed under the SIL Open Font License 1.1 (OFL 1.1). Keep the original SIL OFL notice if redistributing modified font files.
