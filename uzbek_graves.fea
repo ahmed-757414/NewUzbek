@@ -1,0 +1,34 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+lookup uzb_double_grave {
+    sub adieresis gravecomb by uni0201;
+} uzb_double_grave;
+
+lookup uzb_shaft_slash {
+    sub b gravecomb by b_grave.uzb;
+    sub d gravecomb by d_grave.uzb;
+    sub f gravecomb by f_grave.uzb;
+    sub h gravecomb by h_grave.uzb;
+    sub k gravecomb by k_grave.uzb;
+    sub l gravecomb by l_grave.uzb;
+    sub t gravecomb by t_grave.uzb;
+} uzb_shaft_slash;
+
+lookup uzb_shaft_circumflex {
+    sub b uni0302 by b_cir.uzb;
+    sub d uni0302 by d_cir.uzb;
+    sub f uni0302 by f_cir.uzb;
+    sub h uni0302 by h_cir.uzb;
+    sub k uni0302 by k_cir.uzb;
+    sub l uni0302 by l_cir.uzb;
+    sub t uni0302 by t_cir.uzb;
+} uzb_shaft_circumflex;
+
+feature locl {
+    script latn;
+    language dflt;
+        lookup uzb_double_grave;
+        lookup uzb_shaft_slash;
+        lookup uzb_shaft_circumflex;
+} locl;
