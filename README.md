@@ -1,6 +1,6 @@
 # NewUzbek
 Maxïmalist-Etÿmologïc Özbek Alïfbosi va Ïmlo qoïdaläri
-# NewUzbek
+
 
 An experimental Uzbek Latin orthography and custom Gentium-based OpenType font (`UzbekGentium.ttf`) that fuses combining grave (`U+0300`) and circumflex (`U+0302`) accents directly into ascender shafts (`b, d, f, h, k, l, t`) so lines stay compact instead of stacking tall diacritics.
 
